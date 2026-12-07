@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Портфолио — программы, сайты, боты</title>
+<meta name="description" content="Программы для трейдинга, сайты для бизнеса, Telegram-боты и сервисы по подписке. Работающие проекты с живыми ссылками.">
+<meta property="og:title" content="Портфолио — программы, сайты, боты">
+<meta property="og:description" content="Работающие проекты: сервис по подписке, сайты для бизнеса, программы для трейдинга, голосовое управление ПК.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="#">mihaildobr<span>/</span>works</a>
+  <nav>
+    <a href="#works">Работы</a>
+    <a href="#how">Как работаю</a>
+    <a class="btn-s" href="https://t.me/Pelmen_admin" target="_blank" rel="noopener">Написать в Telegram</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="kicker">Разработка под ключ · 2025–2026</p>
+    <h1>Делаю программы, сайты и ботов, которые <em>работают каждый день</em>, а не только на демо.</h1>
+    <p class="lead">Трейдинговые инструменты, сервисы по подписке с оплатой и Telegram-ботом, сайты для бизнеса, голосовое управление компьютером. Ниже собраны реальные проекты: что-то можно открыть, что-то скачать.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#works">Смотреть работы</a>
+      <a class="btn ghost" href="https://t.me/Pelmen_admin" target="_blank" rel="noopener">Обсудить задачу</a>
+    </div>
+  </div>
+
+  <figure class="live">
+    <div class="live-head">
+      <span class="dot" id="liveDot"></span>
+      <span id="liveTitle">Стакан BTC/USDT · Binance · подключаюсь…</span>
+      <span class="live-price mono" id="livePrice">—</span>
+    </div>
+    <canvas id="book" aria-label="Тепловая карта биржевого стакана BTC/USDT в реальном времени"></canvas>
+    <figcaption>
+      Это не картинка: заявки на покупку и продажу биткоина приходят с биржи прямо сейчас. Чем ярче полоса, тем крупнее заявка на этой цене. Та же технология лежит в основе программы <a href="#stakan">Stakan Radar</a>.
+    </figcaption>
+  </figure>
+</section>
+
+<section class="facts">
+  <div><b>13</b><span>серверов в 4 странах держит мой сервис по подписке</span></div>
+  <div><b>7</b><span>готовых сайтов для разных ниш бизнеса</span></div>
+  <div><b>~415</b><span>рынков одновременно слушает скринер TWAP</span></div>
+  <div><b>1 клик</b><span>установка: каждую программу ставит обычный человек без настроек</span></div>
+</section>
+
+<section id="works" class="works">
+  <h2 class="sec-title"><span class="num">/</span>Работы</h2>
+
+  <article class="case big">
+    <div class="case-img"><img src="img/pelmen.jpg" alt="Сайт сервиса Pelmen" loading="lazy"></div>
+    <div class="case-body">
+      <p class="tag">01 · Сервис по подписке · работает</p>
+      <h3>Pelmen — VPN-сервис с ботом, оплатой и своей сетью серверов</h3>
+      <p>Полный продукт с нуля: клиент заходит в Telegram-бота, оплачивает подписку и через минуту подключён. Бот сам выдаёт ключи, продлевает подписки, ведёт реферальную программу. Сервера в 4 странах, автовыбор лучшего, проверка каждые 3 минуты и автоматическое переключение при сбое.</p>
+      <ul class="did">
+        <li>Telegram-бот с оплатой и рефералами</li>
+        <li>13 серверов, мониторинг и аварийное переключение</li>
+        <li>Лендинг и программа администратора для Windows</li>
+      </ul>
+      <p class="stack mono">Python · Telegram Bot API · Xray · nginx · Linux</p>
+      <a class="link" href="https://pelmencloud.site" target="_blank" rel="noopener">Открыть сайт ↗</a>
+    </div>
+  </article>
+
+  <article class="case big rev">
+    <div class="case-img stack3">
+      <img src="img/whitesite.jpg" alt="WhiteSite — главная" loading="lazy">
+      <img src="img/ws_dental.jpg" alt="Сайт стоматологии" loading="lazy">
+      <img src="img/ws_cafe.jpg" alt="Сайт кафе" loading="lazy">
+    </div>
+    <div class="case-body">
+      <p class="tag">02 · Сайты для бизнеса</p>
+      <h3>WhiteSite — 7 продающих сайтов под разные ниши</h3>
+      <p>Стоматология, кафе, салон красоты, фитнес, юрист, стройка, репетитор. Каждый сайт рабочий: онлайн-запись, калькулятор стоимости, меню с корзиной, заявки сразу в Telegram. Сначала под телефон, открывается за 1–2 секунды, политика конфиденциальности и согласия по 152-ФЗ.</p>
+      <ul class="did">
+        <li>Дизайн и вёрстка под каждую нишу</li>
+        <li>Запись, квизы и калькуляторы</li>
+        <li>Заявки в Telegram, Яндекс.Метрика, SEO</li>
+      </ul>
+      <p class="stack mono">HTML · CSS · JavaScript · GitHub Pages</p>
+      <a class="link" href="https://mihaildobr2011-a11y.github.io/whitesite/" target="_blank" rel="noopener">Посмотреть все 7 сайтов ↗</a>
+    </div>
+  </article>
+
+  <article class="case big" id="stakan">
+    <div class="case-img dark"><img src="img/stakan.jpg" alt="Stakan Radar — тепловая карта стакана" loading="lazy"></div>
+    <div class="case-body">
+      <p class="tag">03 · Программа для Windows · трейдинг</p>
+      <h3>Stakan Radar — тепловая карта биржевого стакана</h3>
+      <p>Показывает в реальном времени, где стоят крупные заявки, как они двигаются и кого сейчас больше, покупателей или продавцов. Binance и Bybit, спот и фьючерсы. Сигналы о дисбалансе, запись и повтор сессий. Обычный установщик .exe, работает даже на Windows 7.</p>
+      <p class="stack mono">JavaScript · Electron · WebSocket · Canvas</p>
+      <a class="link" href="https://github.com/mihaildobr2011-a11y/stakan-radar/releases/latest" target="_blank" rel="noopener">Скачать программу ↗</a>
+    </div>
+  </article>
+
+  <div class="grid">
+    <article class="case small">
+      <div class="case-img code" aria-hidden="true">
+<pre class="mono">рынок   сторона   объём   исполнено
+──────  ────────  ──────  ─────────
+  ·        ·        ·        ·
+  ·        ·        ·        ·
+~415 рынков · пул WebSocket-соединений</pre>
+      </div>
+      <p class="tag">04 · Скринер · крипта</p>
+      <h3>TWAP Radar для Hyperliquid</h3>
+      <p>Следит за всеми крупными TWAP-заявками на бирже: кто, сколько, как быстро исполняется и что было с ценой после. Сам восстанавливает историю, бережёт лимиты API, хранит всё в базе.</p>
+      <p class="stack mono">Python · asyncio · WebSocket · SQLite</p>
+      <a class="link" href="https://github.com/mihaildobr2011-a11y/TWAP_SKRINNER" target="_blank" rel="noopener">Код ↗</a>
+    </article>
+
+    <article class="case small">
+      <div class="case-img"><img src="img/olymp.jpg" alt="Олимпиадный курс" loading="lazy"></div>
+      <p class="tag">05 · Обучение · проект для клиента</p>
+      <h3>Интерактивный курс к олимпиаде по математике</h3>
+      <p>Подготовка за один вечер: 5 тем, 40 заданий с мгновенной проверкой, подсказками и разбором, мини-игра, итоговый тест. Прогресс сохраняется. Клиент занимается на нём прямо сейчас.</p>
+      <p class="stack mono">JavaScript · HTML · CSS</p>
+    </article>
+
+    <article class="case small">
+      <div class="case-img voice" aria-hidden="true">
+        <div class="bubble u">Алиса, попроси Джарвис открыть YouTube</div>
+        <div class="bubble a">Открываю YouTube на компьютере.</div>
+        <div class="bubble u">Сделай громкость 30</div>
+        <div class="bubble a">Готово.</div>
+      </div>
+      <p class="tag">06 · Голосовое управление · проект для клиента</p>
+      <h3>«Джарвис»: компьютер слушается Алису</h3>
+      <p>Навык для Яндекс Алисы, сервер-посредник и программа для Windows. Привязка по 6-значному коду, своя библиотека команд: сайты, программы, громкость, музыка, скриншоты, выключение.</p>
+      <p class="stack mono">Python · aiohttp · Алиса API · tkinter</p>
+    </article>
+
+    <article class="case small">
+      <div class="case-img"><img src="img/sf.jpg" alt="Прогноз BTC с коридором вероятности" loading="lazy"></div>
+      <p class="tag">07 · Аналитика · открытый код</p>
+      <h3>Прогноз цен: крипта и Мосбиржа</h3>
+      <p>Прогноз на 15 минут, 1 час, 4 часа и день с коридором и вероятностью роста. Главное здесь — честная проверка: каждую модель сравниваю с простым «цена не изменится» на сотнях прошлых свечей.</p>
+      <p class="stack mono">Python · statsforecast · MOEX ISS · Binance</p>
+      <a class="link" href="https://github.com/mihaildobr2011-a11y/sf-markets" target="_blank" rel="noopener">Код и установщик ↗</a>
+    </article>
+
+    <article class="case small">
+      <div class="case-img"><img src="img/xlstm.jpg" alt="Прогноз GAZP моделью xLSTM" loading="lazy"></div>
+      <p class="tag">08 · Нейросети · открытый код</p>
+      <h3>xLSTM Markets</h3>
+      <p>Нейросеть новой архитектуры xLSTM (NeurIPS 2024) для акций Мосбиржи и криптовалют. Сравнение с обычным LSTM, проверка простой стратегии, установка в один щелчок.</p>
+      <p class="stack mono">Python · PyTorch · xLSTM</p>
+      <a class="link" href="https://github.com/mihaildobr2011-a11y/xlstm-markets" target="_blank" rel="noopener">Код ↗</a>
+    </article>
+
+    <article class="case small">
+      <div class="case-img"><img src="img/3d.jpg" alt="Разрез детали до и после усиления" loading="lazy"></div>
+      <p class="tag">09 · Инженерия · 3D-печать</p>
+      <h3>Усиление детали под нагрузку</h3>
+      <p>Нашёл слабые места (тонкая стенка и острый угол на стыке), добавил плавные утолщения и переделал гнёзда, чтобы печатать без поддержек. На выходе готовый файл для принтера, ~3,5 часа печати.</p>
+      <p class="stack mono">Python · mesh-булевы операции · Bambu Studio</p>
+    </article>
+  </div>
+
+  <article class="case wide">
+    <div class="case-body">
+      <p class="tag">10 · Исследования</p>
+      <h3>Лаборатория методов обучения нейросетей</h3>
+      <p>Программа для Windows, которая на одном компьютере честно сравнивает способы дообучения языковых моделей: стандартный, подходы крупных лабораторий и собственный. Отчёт с графиками, разбором ошибок модели и диагностикой обучения. Сама определяет видеокарту, работает и на AMD, и на NVIDIA.</p>
+      <p class="stack mono">Python · PyTorch · ROCm / CUDA</p>
+    </div>
+  </article>
+</section>
+
+<section id="how" class="how">
+  <h2 class="sec-title"><span class="num">/</span>Как работаю</h2>
+  <ol>
+    <li><b>Разговор</b><span>Выясняю, какую задачу решает проект и как поймём, что он работает. Фиксирую в коротком ТЗ.</span></li>
+    <li><b>Первая версия быстро</b><span>Через несколько дней показываю рабочий вариант, а не макет. Правки вносим на живом.</span></li>
+    <li><b>Проверка</b><span>Тесты, проверка на реальных данных и устройствах. Цифры в отчётах честные, без подгонки.</span></li>
+    <li><b>Запуск и поддержка</b><span>Установщик или сервер, инструкция простым языком, дальше слежу, чтобы всё работало.</span></li>
+  </ol>
+</section>
+
+<section class="contact">
+  <h2>Есть задача? Напишите. Отвечу в течение дня и скажу честно, сколько времени и денег она займёт.</h2>
+  <a class="btn big" href="https://t.me/Pelmen_admin" target="_blank" rel="noopener">Написать в Telegram</a>
+  <a class="gh mono" href="https://github.com/mihaildobr2011-a11y" target="_blank" rel="noopener">github.com/mihaildobr2011-a11y</a>
+</section>
+
+<footer class="mono">© 2026 · mihaildobr/works</footer>
+
+<script src="book.js"></script>
+</body>
+</html>
